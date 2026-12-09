@@ -1,0 +1,41 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments & caches
+.venv/
+venv/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Next.js
+node_modules/
+ui/.next/
+ui/out/
+.next/
+out/
+dist/
+build/
+
+# Environment files (preserve .example templates)
+.env*
+!.env.example
+!.env.test.example
+!*.env.example
+
+# Runtime data & local services (Postgres, Redis, local object storage, logs)
+.runtime/
+logs/
+run/
+dograh_pcm_cache/
+veltrix_storage/
+*.pid
+*.sock
+*.log
+
+# OS / Editor
+.DS_Store
+.vscode/settings.json
