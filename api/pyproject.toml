@@ -1,0 +1,5 @@
+[project]
+name = "veltrix-api"
+version = "2.0.0"
+description = "Backend API for VELTRIX AI multi-tenant voice SaaS platform"
+requires-python = ">=3.11,<3.15"
